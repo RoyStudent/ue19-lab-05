@@ -7,3 +7,5 @@ pip install -r requirements.txt
 
 docker build -t ue19-labo-05 .
 docker run -it --rm --name test ue19-labo-05
+
+//Trivy Ajouté
